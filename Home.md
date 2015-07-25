@@ -21,3 +21,4 @@ WooCommerce Free Gift  is a WordPress WooCommerce plugin that makes gift managem
   - Give gift for anything added in the cart.
 5. Custom promotion message
 6. Customization and translation ready
+7. Loco translate compatible
